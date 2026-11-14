@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.9",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.9/HeroVR_Launcher.exe",
-    "sha256":  "f37dd905f6b4c77651b798d3b61ce0a20348f37c375d810b975bfbc14a399a27",
-    "size":  28177481,
-    "date":  "2026-11-12",
-    "notes":  "1.25.9 alpha - the full batch for Meta Quest operators running HeroVR or HeroVR+VEX (Spawn Point not claimed). adb installs itself on a fresh PC; Devices and OBS panels are on by default with a folder picker for the video pipeline; the session clock starts a new session at zero and survives restarts (pause/resume, anchor); a library that is still starting no longer counts as gone; the background redraw no longer costs half a second per frame; the stall watchdog now measures a real second of lateness instead of its own heartbeat period.",
+    "version":  "1.25.25",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.25/HeroVR_Launcher.exe",
+    "sha256":  "2ac0f51b5d55167d4b4c1081890931fe2396b0cad301c90f81a85687dba4786e",
+    "size":  28203452,
+    "date":  "2026-11-14",
+    "notes":  "1.25.25 alpha - Meta Quest operators running HeroVR or HeroVR+VEX. Spawn Point is NOT claimed (update badges come in 1.25.26); Pico not claimed. Inside: a queue for clips that could not be sent, a WhatsApp Connect window with a self-refreshing QR, headset identity by android_id so a crossed address can no longer command the wrong headset, r19 (a killed montage keeps its raw file and retries), and a bounded encoder. Known: a 40 s clip peaks around 4 GB of ffmpeg memory (25 % of a 16 GB PC, no freeze measured there); the background animation costs 0.5-2.3 s redraws; UI_QUEUE_LAG 211-762 ms. Rebuilt from the same source as the soak.",
     "min_version":  "1.11.0"
 }
