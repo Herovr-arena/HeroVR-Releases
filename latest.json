@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.25",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.25/HeroVR_Launcher.exe",
-    "sha256":  "2ac0f51b5d55167d4b4c1081890931fe2396b0cad301c90f81a85687dba4786e",
-    "size":  28203452,
-    "date":  "2026-11-14",
-    "notes":  "1.25.25 alpha - Meta Quest operators running HeroVR or HeroVR+VEX. Spawn Point is NOT claimed (update badges come in 1.25.26); Pico not claimed. Inside: a queue for clips that could not be sent, a WhatsApp Connect window with a self-refreshing QR, headset identity by android_id so a crossed address can no longer command the wrong headset, r19 (a killed montage keeps its raw file and retries), and a bounded encoder. Known: a 40 s clip peaks around 4 GB of ffmpeg memory (25 % of a 16 GB PC, no freeze measured there); the background animation costs 0.5-2.3 s redraws; UI_QUEUE_LAG 211-762 ms. Rebuilt from the same source as the soak.",
+    "version":  "1.25.153",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/beta/1.25.153/HeroVR_Launcher_1.25.153.exe",
+    "sha256":  "8b6a25cd6f31b948714284785b01b66bd9488c7a4c0e786dc5302354f8f62e9b",
+    "size":  28377701,
+    "date":  "2026-12-01",
+    "notes":  "1.25.153 beta (r79). Soak: 3 days on one process, 51.5 h uptime, 0 UI_STALL over 8 s, 20/20 clips delivered, 0 restarts. Known and named: panels open slowly (SESSION_PANEL_OPEN_MS up to 1334 ms, DEVICES_PANEL_BUILD_MS up to 1020 ms) - slow, not a freeze; the games panel rebuilds its tiles (~700 ms) when a session changes state with the window open; the EVALUATION SESSIONS marker exists only in the picker.",
     "min_version":  "1.11.0"
 }
