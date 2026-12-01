@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.153",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/beta/1.25.153/HeroVR_Launcher_1.25.153.exe",
-    "sha256":  "8b6a25cd6f31b948714284785b01b66bd9488c7a4c0e786dc5302354f8f62e9b",
-    "size":  28377701,
+    "version":  "1.25.155",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.155/HeroVR_Launcher_1.25.155.exe",
+    "sha256":  "b86c302892934ae46b703489adfbd79b1ca9eecf96942fc9a2ab30316c3bbd57",
+    "size":  28419757,
     "date":  "2026-12-01",
-    "notes":  "1.25.153 beta (r79). Soak: 3 days on one process, 51.5 h uptime, 0 UI_STALL over 8 s, 20/20 clips delivered, 0 restarts. Known and named: panels open slowly (SESSION_PANEL_OPEN_MS up to 1334 ms, DEVICES_PANEL_BUILD_MS up to 1020 ms) - slow, not a freeze; the games panel rebuilds its tiles (~700 ms) when a session changes state with the window open; the EVALUATION SESSIONS marker exists only in the picker.",
+    "notes":  "1.25.155 - hotfix over the beta 1.25.153. Update retry and rollback, automatic diagnostics bundle on an error, command tracing, START/LAUNCH refusal reasons, an empty fleet opens the picker, and a build record that covers every module. Known: panels open slowly (SESSION_PANEL_OPEN_MS up to 1334 ms, DEVICES_PANEL_BUILD_MS up to 1839 ms) - slow, not a freeze.",
     "min_version":  "1.11.0"
 }
