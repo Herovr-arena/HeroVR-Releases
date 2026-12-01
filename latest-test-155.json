@@ -1,0 +1,9 @@
+{
+    "version":  "1.25.155",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/rc/1.25.155/HeroVR_Launcher_1.25.155.exe",
+    "sha256":  "b86c302892934ae46b703489adfbd79b1ca9eecf96942fc9a2ab30316c3bbd57",
+    "size":  28419757,
+    "date":  "2026-12-01",
+    "notes":  "TEST CHANNEL (1.25.155) - not a production release",
+    "min_version":  "1.11.0"
+}
