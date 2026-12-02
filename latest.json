@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.155",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.155/HeroVR_Launcher_1.25.155.exe",
-    "sha256":  "b86c302892934ae46b703489adfbd79b1ca9eecf96942fc9a2ab30316c3bbd57",
-    "size":  28419757,
-    "date":  "2026-12-01",
-    "notes":  "1.25.155 - hotfix over the beta 1.25.153. Update retry and rollback, automatic diagnostics bundle on an error, command tracing, START/LAUNCH refusal reasons, an empty fleet opens the picker, and a build record that covers every module. Known: panels open slowly (SESSION_PANEL_OPEN_MS up to 1334 ms, DEVICES_PANEL_BUILD_MS up to 1839 ms) - slow, not a freeze.",
+    "version":  "1.25.159",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.159/HeroVR_Launcher_1.25.159.exe",
+    "sha256":  "ffcaac030be5a0da4214fd397b64a202653969385ce9bf0d5ff99b0c1802ed98",
+    "size":  28439030,
+    "date":  "2026-12-02",
+    "notes":  "1.25.159 - the agent poll backs off per headset instead of waiting 1.6 s for each sleeping one, the agent\u0027s own id is stored beside the adb android_id instead of being compared to it (different namespaces on Android 8+), a network scan runs only when the agent is silent and at most once per 30 minutes, and the synchronous monitor enumeration is logged instead of freezing the interface. Known: the Devices panel still rebuilds its cards on the interface thread (up to 1839 ms) - slow, not a freeze.",
     "min_version":  "1.11.0"
 }
