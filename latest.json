@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.169",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.169/HeroVR_Launcher_1.25.169.exe",
-    "sha256":  "f98966d9b30459109c4948c58a7b68ec886ad2a9843f6359b3a6ea92f25b6afc",
-    "size":  28454670,
+    "version":  "1.25.170",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.170/HeroVR_Launcher_1.25.170.exe",
+    "sha256":  "05c50d47b39e37622c6957560e79afccc3ca3870606c92ee029206a337baa980",
+    "size":  28457387,
     "date":  "2026-12-05",
-    "notes":  "1.25.169 - safety fix: a headset that is not part of this session is never pulled into it. The session reconcile now asks the vendor first and accepts only a headset in this provider\u0027s own lobby; anything else is rejected with a reason and the package name in the log. SESSION_PICKED records the chosen set. Known: a headset that cannot be reached during a provider switch is skipped without a log line yet (1.25.170).",
+    "notes":  "1.25.170 - a provider switch no longer loses headsets silently: every headset in the chosen set ends with HEADSET_SYNC_RESULT or HEADSET_SYNC_SKIPPED with a reason, and one SESSION_TRANSITION line reports picked / reached / skipped (reached counts the headsets that answered, not the ones chosen). A game of another arena provider is reported as other-provider-game. Known: the skipped path has not yet been exercised with a sleeping headset.",
     "min_version":  "1.11.0"
 }
