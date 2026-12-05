@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.170",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.170/HeroVR_Launcher_1.25.170.exe",
-    "sha256":  "05c50d47b39e37622c6957560e79afccc3ca3870606c92ee029206a337baa980",
-    "size":  28457387,
+    "version":  "1.25.175",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.175/HeroVR_Launcher_1.25.175.exe",
+    "sha256":  "9461b9315e75173ffade5c636634630b1850d24cfc174e311b7ee7bff1579082",
+    "size":  28471033,
     "date":  "2026-12-05",
-    "notes":  "1.25.170 - a provider switch no longer loses headsets silently: every headset in the chosen set ends with HEADSET_SYNC_RESULT or HEADSET_SYNC_SKIPPED with a reason, and one SESSION_TRANSITION line reports picked / reached / skipped (reached counts the headsets that answered, not the ones chosen). A game of another arena provider is reported as other-provider-game. Known: the skipped path has not yet been exercised with a sleeping headset.",
+    "notes":  "1.25.175 - STOP runs off the interface thread (UI_STALL_SOFT, STOP_DONE); a provider is detected by its own folder, so stopping HeroVR before a VEX start really stops it and two sessions no longer run at once (PROVIDER_ALIVE, STOP_SWEEP); a switch reports HEADSET_SYNC_SKIPPED and SESSION_TRANSITION with picked/reached/skipped; SET UP follows the transport, not reachability; the provider status poll answers from one native snapshot instead of 318 tasklists a session, with its arity pinned by a test. Known: the tick heartbeat is logged every six seconds, so a 1-2 second freeze cannot be told from the ordinary cadence.",
     "min_version":  "1.11.0"
 }
