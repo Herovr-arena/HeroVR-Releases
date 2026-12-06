@@ -1,7 +1,7 @@
 {
     "version":  "1.25.176",
     "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.176/HeroVR_Launcher_1.25.176.exe",
-    "sha256":  "5d8260168dcffbe7a4b7a5b9d0c1f5bdca3b7f7f1a8cb7b1bd3f8bbfaac6a0a1",
+    "sha256":  "5d8260168dcffbe7ab7e1a8d2bf1b206d6410ba8f8b0ec79cd3fa4543c0f748a",
     "size":  28471044,
     "date":  "2026-12-06",
     "notes":  "1.25.176 - the stall detector beats every second and a soft stall names the activity that was running; STOP_DONE reports killed/missing, SESSION_TRANSITION reports picked/reached/skipped, HEADSET_SYNC_SKIPPED carries a reason; Tools\\UNINSTALL.cmd removes the launcher cleanly and refuses while a session runs. Known: TICK_MS is still written by the six-second status loop until 1.25.177.",
