@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.176",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.176/HeroVR_Launcher_1.25.176.exe",
-    "sha256":  "5d8260168dcffbe7ab7e1a8d2bf1b206d6410ba8f8b0ec79cd3fa4543c0f748a",
-    "size":  28471044,
+    "version":  "1.25.177",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.177/HeroVR_Launcher_1.25.177.exe",
+    "sha256":  "5fa023d2d4046d5568cf4f5626915230fa0fbc0c9cce912ca64b448fa7421314",
+    "size":  28480426,
     "date":  "2026-12-06",
-    "notes":  "1.25.176 - the stall detector beats every second and a soft stall names the activity that was running; STOP_DONE reports killed/missing, SESSION_TRANSITION reports picked/reached/skipped, HEADSET_SYNC_SKIPPED carries a reason; Tools\\UNINSTALL.cmd removes the launcher cleanly and refuses while a session runs. Known: TICK_MS is still written by the six-second status loop until 1.25.177.",
+    "notes":  "1.25.177 - Refresh now in Devices actually starts a new read instead of being dropped while the background poll holds the reader; SET UP offers join/re-key/cancel for a headset that already has an agent from another arena, with an explicit warning before re-keying; PREREQS names the cause when python is missing; INSTALL asks once about a Defender exclusion; the one-second heartbeat is visible (TICK_MS every second, STATUS_TICK_MS for the six-second cycle, HEARTBEAT_SUMMARY once a minute).",
     "min_version":  "1.11.0"
 }
