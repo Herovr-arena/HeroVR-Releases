@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.177",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.177/HeroVR_Launcher_1.25.177.exe",
-    "sha256":  "5fa023d2d4046d5568cf4f5626915230fa0fbc0c9cce912ca64b448fa7421314",
-    "size":  28480426,
-    "date":  "2026-12-06",
-    "notes":  "1.25.177 - Refresh now in Devices actually starts a new read instead of being dropped while the background poll holds the reader; SET UP offers join/re-key/cancel for a headset that already has an agent from another arena, with an explicit warning before re-keying; PREREQS names the cause when python is missing; INSTALL asks once about a Defender exclusion; the one-second heartbeat is visible (TICK_MS every second, STATUS_TICK_MS for the six-second cycle, HEARTBEAT_SUMMARY once a minute).",
+    "version":  "1.25.178",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.178/HeroVR_Launcher_1.25.178.exe",
+    "sha256":  "19b1e07a1c58b811f741b3ae09e07dddee7c2c110f470b5dff48adc1f84b6d8f",
+    "size":  28480818,
+    "date":  "2026-12-07",
+    "notes":  "1.25.178 - the age shown on a Devices card belongs to the read, not to the row: a headset answering every thirty seconds no longer reads \u0027last seen 1 h ago\u0027, the cache cannot make data look fresh, and a card never read says so instead of inventing an age. Arena: 18 hours, 1077 heartbeat summaries with max_gap=0, zero soft stalls.",
     "min_version":  "1.11.0"
 }
