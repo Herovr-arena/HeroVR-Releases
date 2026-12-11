@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.179",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.179/HeroVR_Launcher_1.25.179.exe",
-    "sha256":  "b6318f52e7192553fa431ed96c4de799ad8db071b9bc2576624d2cc6efa05e69",
-    "size":  28481501,
+    "version":  "1.25.180",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.180/HeroVR_Launcher_1.25.180.exe",
+    "sha256":  "4c1990b8d7a440c9506eb6e5b259277da151e1f08ee63a57d41b22997222f261",
+    "size":  28482505,
     "date":  "2026-12-11",
-    "notes":  "1.25.179 - a finished Devices read is applied instead of being thrown away: the read generation is now a structural counter (only Add/Remove/Edit/Repair bump it) and a read is stamped when it starts, not when it is handed over. The panel no longer needs to be closed and reopened to show fresh data, and Refresh works. The refresh counter reports rows / adb / agent / ms instead of a panel cache.",
+    "notes":  "1.25.180 - the eight-second Devices poll no longer calls the refresh as an operator action: it is ignored while a read runs, so a finished read is applied instead of being dropped as stale (arena 2 was 290 applied / 260 dropped). urgent has one meaning in the file: Add, Remove, Edit, Repair and the Refresh button. The log names the source of every refresh.",
     "min_version":  "1.11.0"
 }
