@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.178",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.178/HeroVR_Launcher_1.25.178.exe",
-    "sha256":  "19b1e07a1c58b811f741b3ae09e07dddee7c2c110f470b5dff48adc1f84b6d8f",
-    "size":  28480818,
-    "date":  "2026-12-07",
-    "notes":  "1.25.178 - the age shown on a Devices card belongs to the read, not to the row: a headset answering every thirty seconds no longer reads \u0027last seen 1 h ago\u0027, the cache cannot make data look fresh, and a card never read says so instead of inventing an age. Arena: 18 hours, 1077 heartbeat summaries with max_gap=0, zero soft stalls.",
+    "version":  "1.25.179",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.179/HeroVR_Launcher_1.25.179.exe",
+    "sha256":  "b6318f52e7192553fa431ed96c4de799ad8db071b9bc2576624d2cc6efa05e69",
+    "size":  28481501,
+    "date":  "2026-12-11",
+    "notes":  "1.25.179 - a finished Devices read is applied instead of being thrown away: the read generation is now a structural counter (only Add/Remove/Edit/Repair bump it) and a read is stamped when it starts, not when it is handed over. The panel no longer needs to be closed and reopened to show fresh data, and Refresh works. The refresh counter reports rows / adb / agent / ms instead of a panel cache.",
     "min_version":  "1.11.0"
 }
