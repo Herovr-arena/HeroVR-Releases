@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.181",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.181/HeroVR_Launcher_1.25.181.exe",
-    "sha256":  "5c4a8bcc333c177a830676a55ecf074b98c778815ebd6d065efede6baaf38d6f",
-    "size":  28489436,
+    "version":  "1.25.183",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.183/HeroVR_Launcher_1.25.183.exe",
+    "sha256":  "3d217820b21e4daa68be6dd81a8bf308765ca3d22c997e432262bf4de879343a",
+    "size":  28499457,
     "date":  "2026-12-12",
-    "notes":  "1.25.181 - a headset that is known never disappears from the Devices panel: rows are the union of adb, the agent answers and the registry, and a headset that did not answer is a card marked Agent sleeping instead of a missing card. Three permanent instruments name where a row is lost. The arena address probe stops asking a provider that is not installed on every poll.",
+    "notes":  "1.25.183 - the interface no longer flushes Tk layout from inside its own drawing: one guarded flush, nesting refused and named. WhatsApp polling, QR fetching and the START pre-check move off the Tk callbacks into workers, one request in flight. Worst stall 3.6 s instead of 13.7 s; a label update 79 ms instead of 4751 ms.",
     "min_version":  "1.11.0"
 }
