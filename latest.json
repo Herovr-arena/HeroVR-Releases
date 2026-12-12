@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.180",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.180/HeroVR_Launcher_1.25.180.exe",
-    "sha256":  "4c1990b8d7a440c9506eb6e5b259277da151e1f08ee63a57d41b22997222f261",
-    "size":  28482505,
-    "date":  "2026-12-11",
-    "notes":  "1.25.180 - the eight-second Devices poll no longer calls the refresh as an operator action: it is ignored while a read runs, so a finished read is applied instead of being dropped as stale (arena 2 was 290 applied / 260 dropped). urgent has one meaning in the file: Add, Remove, Edit, Repair and the Refresh button. The log names the source of every refresh.",
+    "version":  "1.25.181",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.181/HeroVR_Launcher_1.25.181.exe",
+    "sha256":  "5c4a8bcc333c177a830676a55ecf074b98c778815ebd6d065efede6baaf38d6f",
+    "size":  28489436,
+    "date":  "2026-12-12",
+    "notes":  "1.25.181 - a headset that is known never disappears from the Devices panel: rows are the union of adb, the agent answers and the registry, and a headset that did not answer is a card marked Agent sleeping instead of a missing card. Three permanent instruments name where a row is lost. The arena address probe stops asking a provider that is not installed on every poll.",
     "min_version":  "1.11.0"
 }
