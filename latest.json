@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.183",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.183/HeroVR_Launcher_1.25.183.exe",
-    "sha256":  "3d217820b21e4daa68be6dd81a8bf308765ca3d22c997e432262bf4de879343a",
-    "size":  28499457,
+    "version":  "1.25.185",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.185/HeroVR_Launcher_1.25.185.exe",
+    "sha256":  "89042cdc74430321859d87eb7407e115663fee456c396e9345a387599b70d070",
+    "size":  28510605,
     "date":  "2026-12-12",
-    "notes":  "1.25.183 - the interface no longer flushes Tk layout from inside its own drawing: one guarded flush, nesting refused and named. WhatsApp polling, QR fetching and the START pre-check move off the Tk callbacks into workers, one request in flight. Worst stall 3.6 s instead of 13.7 s; a label update 79 ms instead of 4751 ms.",
+    "notes":  "1.25.185 - the interface no longer starts threads in its tick (the eight-second blocks), nests Tk flushes (the guard sits in the wrapper every caller passes), or waits 2.5 s for a headset known to be asleep. Arena: UI_STUCK 0, UI_STALL_SOFT 0, SUBPROC_ON_UI 0, the agent batch down from 2.5-3.0 s to 453 ms.",
     "min_version":  "1.11.0"
 }
