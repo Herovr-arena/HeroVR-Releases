@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.190",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.190/HeroVR_Launcher_1.25.190.exe",
-    "sha256":  "61ab36a5ee7e45512d52c1160e5a59bb0844aa42670da3e5337755445b353510",
-    "size":  28521860,
+    "version":  "1.25.191",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.191/HeroVR_Launcher_1.25.191.exe",
+    "sha256":  "b7224d3fbf98377954b552c7f257f41ebd6d9a9095355048c33d979747c576db",
+    "size":  28529671,
     "date":  "2026-12-13",
-    "notes":  "1.25.190 - a Spawn Point session with nobody in it is still a session: the card shows Session (0) instead of Stopped, the SESSION button keeps working as the door to the roster, and adding headsets there fills the empty session without a restart. Includes 1.25.189: an empty selection means nobody, not everybody.",
+    "notes":  "1.25.191 - the player types their own name on the vendor\u0027s keyboard: NAMES - ALL and a NAME button on every session row fire the lounge\u0027s own ShowNameKeyboard control, and the row shows the name the arena reports, with the vendor\u0027s automatic name dimmed. Random names stay. Includes 1.25.190: a session with nobody in it keeps its SESSION door.",
     "min_version":  "1.11.0"
 }
