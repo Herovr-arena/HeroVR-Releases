@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.187",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.187/HeroVR_Launcher_1.25.187.exe",
-    "sha256":  "25206563e50127dcc4b6759d822426ecafe66c9fbb1c5fc3a51e40deee1ba4ff",
-    "size":  28519255,
+    "version":  "1.25.189",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.189/HeroVR_Launcher_1.25.189.exe",
+    "sha256":  "b37f7e3be2fc49c468592368a488a8b81ceffc77a01a45e653198ed86e6c535f",
+    "size":  28520606,
     "date":  "2026-12-13",
-    "notes":  "1.25.187 - a headset known to be asleep is polled with a 0.8 s timeout instead of 2.5: the branch that picks it was unreachable because the only caller passed the poll timeout explicitly. Failures now record TIMEOUT at 805 ms, the poll batch reaches 811 ms once sleeping headsets are known. Includes 1.25.186: the network gate printed by INSTALL, the video pipeline installed to C:\\HeroVR Games, a NETWORK table cross-check, and Tools\\ updated by the updater from 1.25.187 on.",
+    "notes":  "1.25.189 - an empty selection means nobody, not everybody: a free start with no headsets no longer adds all of them to a Spawn Point session, and the same rule covers sending HOME and pushing a lobby. Includes 1.25.187: a headset known to be asleep is polled with 0.8 s instead of 2.5.",
     "min_version":  "1.11.0"
 }
