@@ -1,9 +1,9 @@
 {
-    "version":  "1.25.185",
-    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.185/HeroVR_Launcher_1.25.185.exe",
-    "sha256":  "89042cdc74430321859d87eb7407e115663fee456c396e9345a387599b70d070",
-    "size":  28510605,
-    "date":  "2026-12-12",
-    "notes":  "1.25.185 - the interface no longer starts threads in its tick (the eight-second blocks), nests Tk flushes (the guard sits in the wrapper every caller passes), or waits 2.5 s for a headset known to be asleep. Arena: UI_STUCK 0, UI_STALL_SOFT 0, SUBPROC_ON_UI 0, the agent batch down from 2.5-3.0 s to 453 ms.",
+    "version":  "1.25.187",
+    "url":  "https://github.com/Herovr-arena/HeroVR-Releases/releases/download/v1.25.187/HeroVR_Launcher_1.25.187.exe",
+    "sha256":  "25206563e50127dcc4b6759d822426ecafe66c9fbb1c5fc3a51e40deee1ba4ff",
+    "size":  28519255,
+    "date":  "2026-12-13",
+    "notes":  "1.25.187 - a headset known to be asleep is polled with a 0.8 s timeout instead of 2.5: the branch that picks it was unreachable because the only caller passed the poll timeout explicitly. Failures now record TIMEOUT at 805 ms, the poll batch reaches 811 ms once sleeping headsets are known. Includes 1.25.186: the network gate printed by INSTALL, the video pipeline installed to C:\\HeroVR Games, a NETWORK table cross-check, and Tools\\ updated by the updater from 1.25.187 on.",
     "min_version":  "1.11.0"
 }
